@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88684271e27adb843b6570957c9e7637, type: 3}
+  m_Name: _vrm1_
+  m_EditorClassIdentifier: 
+  m_prefab: {fileID: -1728013695380148634, guid: 4cc42a00dd79dd24a8eab5a76855ad26,
+    type: 3}
+  Meta:
+    Name: AvatarSample_C
+    Version: 1.0
+    Authors:
+    - pixiv VRoid Project
+    CopyrightInformation: 
+    ContactInformation: 
+    References: []
+    ThirdPartyLicenses: 
+    Thumbnail: {fileID: 2178681595258467215, guid: 4cc42a00dd79dd24a8eab5a76855ad26,
+      type: 3}
+    AvatarPermission: 0
+    ViolentUsage: 0
+    SexualUsage: 0
+    CommercialUsage: 0
+    PoliticalOrReligiousUsage: 0
+    AntisocialOrHateUsage: 0
+    CreditNotation: 0
+    Redistribution: 0
+    Modification: 0
+    OtherLicenseUrl: 
+  Expression:
+    Happy: {fileID: 11400000, guid: de29809ccf783df44b332c4f4dee8993, type: 2}
+    Angry: {fileID: 11400000, guid: 70f90048e8e9cf84b88aa12db3935029, type: 2}
+    Sad: {fileID: 11400000, guid: c8af5e8b9b5bf184dae93b30907af44b, type: 2}
+    Relaxed: {fileID: 11400000, guid: 89448568bb7e81142ace7ba966561c32, type: 2}
+    Surprised: {fileID: 11400000, guid: 3b35beba714111544a619be402599979, type: 2}
+    Aa: {fileID: 11400000, guid: 867e5ee7b5c22a4419fd25cf49da9fa9, type: 2}
+    Ih: {fileID: 11400000, guid: c02b4cd6cc5795d4abb3df3113983bf1, type: 2}
+    Ou: {fileID: 11400000, guid: d74a8b6dbfbedea4591047a3ed310782, type: 2}
+    Ee: {fileID: 11400000, guid: 8f72186da61b7404385e214e233112e2, type: 2}
+    Oh: {fileID: 11400000, guid: 2c6be919d936b0e4783c41a8796e3335, type: 2}
+    Blink: {fileID: 11400000, guid: 628e531450957b849b8f652bed4f8f79, type: 2}
+    BlinkLeft: {fileID: 11400000, guid: fb8d3f63c7b472840a721b0695dd1098, type: 2}
+    BlinkRight: {fileID: 11400000, guid: 1d688a681b7cd744c98368084a36fc10, type: 2}
+    LookUp: {fileID: 11400000, guid: ab7947dd1fdbd6f42a7bb13b6e9f234b, type: 2}
+    LookDown: {fileID: 11400000, guid: d25aa9802959ed64ba6d3b6e09bf0ea3, type: 2}
+    LookLeft: {fileID: 11400000, guid: 33ea20fc9ac178c43bc3c83744e9f580, type: 2}
+    LookRight: {fileID: 11400000, guid: 6be7c1ef00cb5da4a8a2cd456e511c79, type: 2}
+    Neutral: {fileID: 11400000, guid: 5a6a3224771ff3f4b9e587d8b9e464cf, type: 2}
+    CustomClips: []
+  LookAt:
+    OffsetFromHead: {x: -0, y: 0.06, z: 0}
+    LookAtType: 0
+    HorizontalOuter:
+      CurveXRangeDegree: 90
+      CurveYRangeDegree: 12
+    HorizontalInner:
+      CurveXRangeDegree: 90
+      CurveYRangeDegree: 8
+    VerticalDown:
+      CurveXRangeDegree: 90
+      CurveYRangeDegree: 10
+    VerticalUp:
+      CurveXRangeDegree: 90
+      CurveYRangeDegree: 10
+  FirstPerson:
+    Renderers:
+    - Renderer: Face
+      FirstPersonFlag: 0
+    - Renderer: Body
+      FirstPersonFlag: 0
+    - Renderer: Hair
+      FirstPersonFlag: 0

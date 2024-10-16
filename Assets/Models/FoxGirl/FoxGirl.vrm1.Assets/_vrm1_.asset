@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88684271e27adb843b6570957c9e7637, type: 3}
+  m_Name: _vrm1_
+  m_EditorClassIdentifier: 
+  m_prefab: {fileID: -1728013695380148634, guid: 317cc3f8e2dbf1d45a02d3eee488d0bf,
+    type: 3}
+  Meta:
+    Name: FoxGirl
+    Version: 1.0
+    Authors:
+    - cutehusky
+    CopyrightInformation: 
+    ContactInformation: 
+    References: []
+    ThirdPartyLicenses: 
+    Thumbnail: {fileID: 2800000, guid: 9cf1dbc2c8c199f4f862d071c9edbc81, type: 3}
+    AvatarPermission: 0
+    ViolentUsage: 0
+    SexualUsage: 0
+    CommercialUsage: 0
+    PoliticalOrReligiousUsage: 0
+    AntisocialOrHateUsage: 0
+    CreditNotation: 0
+    Redistribution: 0
+    Modification: 0
+    OtherLicenseUrl: 
+  Expression:
+    Happy: {fileID: 11400000, guid: a9b5660836434284fa798e08cef1b572, type: 2}
+    Angry: {fileID: 11400000, guid: 8d6de263d232b0e4680458fc00d19ab4, type: 2}
+    Sad: {fileID: 11400000, guid: 111c72cbbbe1645469cbde974fadf935, type: 2}
+    Relaxed: {fileID: 11400000, guid: 7ed553c3be1f78049b7255e4a918e4f6, type: 2}
+    Surprised: {fileID: 11400000, guid: 781184b951ccea34b89597afea8e87fd, type: 2}
+    Aa: {fileID: 11400000, guid: 24ac607ebc03144478c44cc595b51b54, type: 2}
+    Ih: {fileID: 11400000, guid: 2f3a453290aa294458c3c7041744e5c4, type: 2}
+    Ou: {fileID: 11400000, guid: f5f7e82cf60618444af837c1badfc48c, type: 2}
+    Ee: {fileID: 11400000, guid: 660ace13e7360444a806fe9e99520c2e, type: 2}
+    Oh: {fileID: 11400000, guid: 9842f066648254141a3a786825dfd2c9, type: 2}
+    Blink: {fileID: 11400000, guid: b9f660baf6785d94abb52499687a9786, type: 2}
+    BlinkLeft: {fileID: 11400000, guid: d0e0305fa2849494f82bee503e58e38e, type: 2}
+    BlinkRight: {fileID: 11400000, guid: b6cceb2d8ea46684c988693be7a362fc, type: 2}
+    LookUp: {fileID: 11400000, guid: c0636903f2a360c4dbe26530694fe57c, type: 2}
+    LookDown: {fileID: 11400000, guid: a265d16cb1e58c34d87532ec5e534113, type: 2}
+    LookLeft: {fileID: 11400000, guid: 90995cd5c9de9494facb1893b18a69c9, type: 2}
+    LookRight: {fileID: 11400000, guid: 891a0a29b2d1ca5428f57afd30a8576d, type: 2}
+    Neutral: {fileID: 11400000, guid: 45569edf9d6b8af48a47045baf3ac91d, type: 2}
+    CustomClips: []
+  LookAt:
+    OffsetFromHead: {x: -0, y: 0.06, z: 0}
+    LookAtType: 0
+    HorizontalOuter:
+      CurveXRangeDegree: 90
+      CurveYRangeDegree: 12
+    HorizontalInner:
+      CurveXRangeDegree: 90
+      CurveYRangeDegree: 8
+    VerticalDown:
+      CurveXRangeDegree: 90
+      CurveYRangeDegree: 10
+    VerticalUp:
+      CurveXRangeDegree: 90
+      CurveYRangeDegree: 10
+  FirstPerson:
+    Renderers:
+    - Renderer: Face
+      FirstPersonFlag: 0
+    - Renderer: Body
+      FirstPersonFlag: 0
+    - Renderer: Hair
+      FirstPersonFlag: 0
