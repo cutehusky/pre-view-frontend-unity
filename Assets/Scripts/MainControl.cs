@@ -4,6 +4,11 @@ using UnityEngine;
 
 public class MainControl : MonoBehaviour
 {
+    public void Awake()
+    {
+        WebGLInput.captureAllKeyboardInput = false;
+    }
+    
     [SerializeField] private List<ExpressionControl> modelList;
     public int currentSelectedModel = 0;
     public void SelectModel(int id)
